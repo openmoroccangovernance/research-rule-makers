@@ -1,11 +1,11 @@
 type,type_key,category,count,share
-arrêté,arrete,ministerial,106748,0.5515
-décret,decret,governmental,31303,0.1617
-décision,decision,regulatory,18535,0.0958
+arrêté,arrete,ministerial,106749,0.5515
+décret,decret,governmental,31301,0.1617
+décision,decision,regulatory,18539,0.0958
 other,other,other,14958,0.0773
-dahir,dahir,royal,7547,0.0390
-avis,avis,regulatory,7017,0.0362
-arrêté conjoint,arrete conjoint,ministerial,5051,0.0261
+dahir,dahir,royal,7548,0.0390
+avis,avis,regulatory,7013,0.0362
+arrêté conjoint,arrete conjoint,ministerial,5050,0.0261
 (empty),(empty),other,1128,0.0058
 erratum,erratum,other,819,0.0042
 dahir-loi,dahir-loi,royal,72,0.0004

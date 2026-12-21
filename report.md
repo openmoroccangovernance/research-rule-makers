@@ -9,12 +9,12 @@ What share of Moroccan norms comes from the king (dahir), parliament (loi), the 
 ## Data
 
 - Source: the corpus API at `https://api.journal.openmoroccangovernment.site` (JSON:API 1.1), read in this run.
-- Entries read: 229,861 of 229,983 the API listed.
+- Entries read: 229,842 of 229,983 the API listed.
 - Issues read: 12,744 of 12,744 the API listed.
 - Texts span 1889-06-22 to 2026-12-08 by the text's own date (else the issue's).
 - Latest issue in the snapshot: 2026-12-08.
-- Kept after deduplication: 193,575 distinct texts (36,286 rows dropped, see `data/entries.csv`).
-- Dates: 165,286 from the text itself, 28,289 from the issue's date, 0 undated.
+- Kept after deduplication: 193,574 distinct texts (36,268 rows dropped, see `data/entries.csv`).
+- Dates: 165,288 from the text itself, 28,286 from the issue's date, 0 undated.
 - The registry counted 246,354 documents (176,817 works, 202,956 expressions, 544 manifestations) when this run read it.
 
 ## Method
@@ -39,21 +39,21 @@ The year is the text's own date, falling back to its issue's date. The 2011 spli
 
 ### The mix overall
 
-Over 193,575 distinct texts, the largest block is **ministerial**.
+Over 193,574 distinct texts, the largest block is **ministerial**.
 
 | category | texts | share |
 |---|---|---|
-| royal | 7,619 | 3.9% |
+| royal | 7,620 | 3.9% |
 | parliamentary | 63 | 0.0% |
-| governmental | 31,361 | 16.2% |
+| governmental | 31,359 | 16.2% |
 | ministerial | 111,799 | 57.8% |
 | regulatory | 25,643 | 13.2% |
 | judicial | 0 | 0.0% |
 | other | 17,090 | 8.8% |
 
-The king's dahirs are 7,619 texts (3.9%), laws 63 (0.0%), government decrees 31,361 (16.2%) and ministerial orders 111,799 (57.8%).
+The king's dahirs are 7,620 texts (3.9%), laws 63 (0.0%), government decrees 31,359 (16.2%) and ministerial orders 111,799 (57.8%).
 
-A further 1,219 royal entries are titled “portant promulgation de la loi…” (French edition wording): the law is parliament's, but it reaches the Bulletin through a dahir and is counted as royal here, so the parliamentary share is a lower bound.
+A further 1,221 royal entries are titled “portant promulgation de la loi…” (French edition wording): the law is parliament's, but it reaches the Bulletin through a dahir and is counted as royal here, so the parliamentary share is a lower bound.
 
 ### By decade
 
@@ -63,85 +63,85 @@ A further 1,219 royal entries are titled “portant promulgation de la loi…”
 | 1910s | 138 | 48 | 0 | 7 | 35 | 16 | 0 | 32 |
 | 1920s | 40 | 22 | 0 | 17 | 1 | 0 | 0 | 0 |
 | 1930s | 67 | 28 | 0 | 26 | 10 | 3 | 0 | 0 |
-| 1940s | 93 | 35 | 0 | 47 | 6 | 5 | 0 | 0 |
-| 1950s | 9160 | 1622 | 1 | 2519 | 575 | 1507 | 0 | 2936 |
-| 1960s | 19809 | 1537 | 18 | 3279 | 4490 | 4268 | 0 | 6217 |
-| 1970s | 20298 | 668 | 29 | 2763 | 8870 | 3427 | 0 | 4541 |
-| 1980s | 15648 | 367 | 8 | 3019 | 10081 | 1203 | 0 | 970 |
-| 1990s | 25670 | 640 | 2 | 3980 | 18627 | 1553 | 0 | 868 |
-| 2000s | 28968 | 969 | 4 | 5094 | 19513 | 2796 | 0 | 592 |
-| 2010s | 44462 | 1188 | 0 | 5732 | 29157 | 7924 | 0 | 461 |
-| 2020s | 29221 | 495 | 1 | 4878 | 20433 | 2941 | 0 | 473 |
+| 1940s | 94 | 35 | 0 | 47 | 6 | 6 | 0 | 0 |
+| 1950s | 9158 | 1622 | 1 | 2517 | 575 | 1507 | 0 | 2936 |
+| 1960s | 19807 | 1538 | 18 | 3277 | 4490 | 4266 | 0 | 6218 |
+| 1970s | 20299 | 668 | 29 | 2764 | 8869 | 3427 | 0 | 4542 |
+| 1980s | 15649 | 368 | 8 | 3020 | 10081 | 1203 | 0 | 969 |
+| 1990s | 25667 | 639 | 2 | 3979 | 18627 | 1552 | 0 | 868 |
+| 2000s | 28968 | 969 | 4 | 5093 | 19515 | 2796 | 0 | 591 |
+| 2010s | 44465 | 1188 | 0 | 5735 | 29156 | 7925 | 0 | 461 |
+| 2020s | 29221 | 495 | 1 | 4877 | 20433 | 2942 | 0 | 473 |
 
 ### Before and after the 2011 Constitution
 
 | split | texts | royal | parliamentary | governmental | ministerial | regulatory | judicial |
 |---|---|---|---|---|---|---|---|
-| pre-2011 | 125885 | 4.8% | 0.0% | 17.1% | 53.1% | 12.1% | 0.0% |
-| post-2011 | 67690 | 2.4% | 0.0% | 14.6% | 66.4% | 15.4% | 0.0% |
+| pre-2011 | 125882 | 4.8% | 0.0% | 17.1% | 53.1% | 12.1% | 0.0% |
+| post-2011 | 67692 | 2.4% | 0.0% | 14.6% | 66.4% | 15.4% | 0.0% |
 
 Government terms:
 
 | period | texts | royal | parliamentary | governmental | ministerial | regulatory | judicial | other |
 |---|---|---|---|---|---|---|---|---|
-| pre-2011 | 125885 | 6024 | 62 | 21476 | 66881 | 15237 | 0 | 16205 |
+| pre-2011 | 125882 | 6025 | 62 | 21472 | 66883 | 15235 | 0 | 16205 |
 | 2011 transition | 1701 | 231 | 0 | 299 | 1083 | 56 | 0 | 32 |
-| term 2012-2015 | 18544 | 465 | 0 | 2189 | 12619 | 3034 | 0 | 237 |
-| term 2016-2020 | 22247 | 483 | 0 | 3144 | 13707 | 4698 | 0 | 215 |
-| term 2021- | 25198 | 416 | 1 | 4253 | 17509 | 2618 | 0 | 401 |
+| term 2012-2015 | 18545 | 465 | 0 | 2191 | 12617 | 3035 | 0 | 237 |
+| term 2016-2020 | 22248 | 483 | 0 | 3145 | 13707 | 4698 | 0 | 215 |
+| term 2021- | 25198 | 416 | 1 | 4252 | 17509 | 2619 | 0 | 401 |
 
 ### Delegation: decrees and orders per law
 
-Overall 2272.4 decrees and orders per law (143,160 against 63). Years with no law have no ratio.
+Overall 2272.3 decrees and orders per law (143,158 against 63). Years with no law have no ratio.
 
 | year | laws | decrees | orders | ratio |
 |---|---|---|---|---|
-| 2015 | 0 | 693 | 2745 |  |
-| 2016 | 0 | 747 | 2469 |  |
+| 2015 | 0 | 693 | 2743 |  |
+| 2016 | 0 | 746 | 2469 |  |
 | 2017 | 0 | 543 | 2446 |  |
-| 2018 | 0 | 515 | 2471 |  |
+| 2018 | 0 | 517 | 2471 |  |
 | 2019 | 0 | 714 | 3397 |  |
 | 2020 | 0 | 625 | 2924 |  |
-| 2021 | 0 | 716 | 3555 |  |
-| 2022 | 0 | 699 | 3342 |  |
-| 2023 | 0 | 724 | 3022 |  |
-| 2024 | 0 | 805 | 2905 |  |
+| 2021 | 0 | 716 | 3556 |  |
+| 2022 | 0 | 699 | 3341 |  |
+| 2023 | 0 | 724 | 3023 |  |
+| 2024 | 0 | 804 | 2905 |  |
 | 2025 | 0 | 720 | 2569 |  |
-| 2026 | 1 | 589 | 2116 | 2705.0 |
+| 2026 | 1 | 589 | 2115 | 2704.0 |
 
 ### Who signs
 
 | issuer (as read) | category | texts | share |
 |---|---|---|---|
-| (none) | ministerial | 163,480 | 84.5% |
-| لوزير التعليم العالي والبحث العلمي والابتكار | ministerial | 5,911 | 3.1% |
+| (none) | ministerial | 163,476 | 84.5% |
+| لوزير التعليم العالي والبحث العلمي والابتكار | ministerial | 5,912 | 3.1% |
 | للأمين العام للحكومة | governmental | 2,403 | 1.2% |
 | للوزير المنتدب لدى وزير التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي المكلف بالتعليم العالي والبحث العلمي | ministerial | 1,753 | 0.9% |
 | لوزير الداخلية | ministerial | 1,597 | 0.8% |
-| لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات | ministerial | 1,526 | 0.8% |
+| لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات | ministerial | 1,527 | 0.8% |
 | لمجلس المنافسة | regulatory | 954 | 0.5% |
 | لوزيرة الاقتصاد والمالية | ministerial | 823 | 0.4% |
 | لوزير التربية الوطنية والتعليم الأولي والرياضة | ministerial | 787 | 0.4% |
 | لوزير التعليم العالي والبحث العلمي وتكوين الأطر | ministerial | 756 | 0.4% |
-| لوزير التجهيز والماء | ministerial | 479 | 0.2% |
+| لوزير التجهيز والماء | ministerial | 480 | 0.2% |
 | لوزير الاقتصاد والمالية وإصلاح الإدارة | ministerial | 421 | 0.2% |
 | لوزير الصحة والحماية الاجتماعية | ministerial | 418 | 0.2% |
-| لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابا ت | ministerial | 342 | 0.2% |
+| لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابا ت | ministerial | 343 | 0.2% |
 | لوزيرة الانتقال الطاقي والتنمية المستدامة | ministerial | 320 | 0.2% |
 
-163,480 texts carry no issuer line at all; their category is the type's.
+163,476 texts carry no issuer line at all; their category is the type's.
 
 ### Types as read
 
 | type | category | texts | share |
 |---|---|---|---|
-| arrêté | ministerial | 106,748 | 55.1% |
-| décret | governmental | 31,303 | 16.2% |
-| décision | regulatory | 18,535 | 9.6% |
+| arrêté | ministerial | 106,749 | 55.1% |
+| décret | governmental | 31,301 | 16.2% |
+| décision | regulatory | 18,539 | 9.6% |
 | other | other | 14,958 | 7.7% |
-| dahir | royal | 7,547 | 3.9% |
-| avis | regulatory | 7,017 | 3.6% |
-| arrêté conjoint | ministerial | 5,051 | 2.6% |
+| dahir | royal | 7,548 | 3.9% |
+| avis | regulatory | 7,013 | 3.6% |
+| arrêté conjoint | ministerial | 5,050 | 2.6% |
 | (empty) | other | 1,128 | 0.6% |
 | erratum | other | 819 | 0.4% |
 | dahir-loi | royal | 72 | 0.0% |
